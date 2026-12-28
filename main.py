@@ -2,7 +2,7 @@
 import os as _os
 from pathlib import Path as _Path
 
-ENTRY_TEXT = "Five more minutes and I'll become a person who exercises and pays bills early."
+ENTRY_TEXT = "Five more minutes and I'll become a person who exercises, pays bills early, and never negotiates with appliances again."
 
 
 def emit_entry():

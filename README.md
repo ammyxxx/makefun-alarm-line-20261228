@@ -8,6 +8,6 @@ Bounty: [https://make.fun/bounty/u-mellow-orca-60-1687-one-line-you-say-to-your-
 
 Entry program: `main.py` writes the entry to `/output/`.
 
-Five more minutes and I'll become a person who exercises and pays bills early.
+Five more minutes and I'll become a person who exercises, pays bills early, and never negotiates with appliances again.
 
 Run `python3 main.py` and read `entry.txt` under `$OUTPUT_DIR`.
